@@ -1,0 +1,15 @@
+# Bot Hosting Bot - Requirements
+# Generated from source code analysis
+
+# Telegram Bot Framework
+telebot>=0.0.5
+pyTelegramBotAPI>=4.14.0
+
+# Web Server (Keep Alive)
+Flask>=2.3.0
+
+# System Process Management
+psutil>=5.9.0
+
+# HTTP Requests
+requests>=2.31.0
